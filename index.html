@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security+ 701 — Ports Quiz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Security+ 701 Ports Quiz</h1>
+      <p class="subtitle">Fill in the port and protocol for each service</p>
+    </header>
+
+    <main>
+      <section class="card" id="settingsCard">
+        <div class="settings" id="settings">
+          <label for="questionCount">Number of questions</label>
+          <select id="questionCount" aria-label="Number of questions">
+            <option value="5">5 questions</option>
+            <option value="10" selected>10 questions</option>
+            <option value="15">15 questions</option>
+            <option value="28">All (28 questions)</option>
+          </select>
+          <button type="button" class="btn btn-primary" data-action="start">Start Quiz</button>
+        </div>
+      </section>
+
+      <section class="card u-hidden" id="quizCard" aria-labelledby="quizTitle">
+        <h2 id="quizTitle" class="visually-hidden">Quiz questions</h2>
+        <table class="quiz-table" id="quizTable">
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Port</th>
+              <th>Protocol</th>
+            </tr>
+          </thead>
+          <tbody id="quizBody">
+            <!-- Rows populated by script.js -->
+          </tbody>
+        </table>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="submitBtn">Submit Answers</button>
+          <button type="button" class="btn btn-secondary u-hidden" id="restartBtn">Try Again</button>
+        </div>
+
+        <div class="results" id="results" aria-live="polite">
+          <div class="score" id="scoreDisplay">0%</div>
+          <div class="score-label" id="scoreLabel">0 / 0 correct</div>
+          <div class="grade" id="gradeDisplay" aria-hidden="true">-</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
